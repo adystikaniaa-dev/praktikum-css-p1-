@@ -1,0 +1,15 @@
+p {
+    font-family: 'Times New Roman', Times , sans-serif;
+    color: #333;
+}
+
+.highlight {
+    background-color: pink;
+    font-weight: bold;
+}
+
+#Judul-utama {
+    color: pink;
+    background-color: rgb(232, 95, 118);
+    text-align: center;
+}
